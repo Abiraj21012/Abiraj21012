@@ -59,7 +59,7 @@ Career goal: Grow into a professional who can analyze data, build reliable data 
 </p>
 
 <p align="center">
-  <a href="https://abiraj-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://rajeshwaran-abiraj.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://drive.google.com/file/d/1zpgayrdKIKKj0zKIjLgT7K_WCRIk0uVY/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View_CV-FF6C37?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
 </p>
 
